@@ -1,6 +1,6 @@
 # Known Issues
 
-Known limitations of TwoTile 1.0.9 (public beta), and the environments it has been tested in.
+Known limitations of TwoTile 1.0.10 (public beta), and the environments it has been tested in.
 
 TwoTile is shown in English from version 1.0.9. Earlier versions are shown only in Japanese.
 
